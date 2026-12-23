@@ -54,8 +54,8 @@ A desktop task management application developed using Java Swing.
 ## 📬 Contact
 
 - **GitHub:** https://github.com/nillavani
-- **LinkedIn:** Add your LinkedIn profile link
-- **Email:** Add your professional email address
+- **LinkedIn:** https://www.linkedin.com/in/vani-nilla
+- **Email:** vaninilla1302@gmail.com
 
 ---
 
